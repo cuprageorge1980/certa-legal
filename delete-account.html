@@ -29,7 +29,7 @@ hr{border:0;border-top:1px solid var(--line);margin:1.5em 0}
 .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:18px 0}
 .steps{padding-left:1.2em}
 footer{text-align:center;color:var(--soft);font:14px/1.5 system-ui,Arial,sans-serif;padding:0 16px 36px}
-</style>
+.updated{color:var(--soft);font:14px system-ui,Arial,sans-serif;margin-bottom:20px}.box{background:var(--card);border-left:4px solid var(--gold);padding:12px 16px;border-radius:4px;margin:16px 0}</style>
 </head>
 <body>
 <header><a href="index.html"><img src="logo.png" alt="Certa"><span>CERTA</span></a></header>
@@ -40,42 +40,41 @@ footer{text-align:center;color:var(--soft);font:14px/1.5 system-ui,Arial,sans-se
 <a href="delete-account.html" class="on">Ștergerea contului</a>
 </nav>
 <main>
+    <h1>Ștergerea contului Certa</h1>
+    <div class="updated">Ultima actualizare: 15 decembrie 2026</div>
 
+    <p>Poți șterge oricând contul Certa și toate datele asociate. Ștergerea este definitivă și nu poate fi anulată.</p>
 
-<h1>Ștergerea contului Certa</h1>
-<p>Poți șterge oricând contul Certa și toate datele asociate. Ștergerea este definitivă și nu poate fi anulată.</p>
+    <h2>1. Din aplicație (cel mai rapid)</h2>
+    <div class="box">
+      <ol style="margin-bottom: 0;">
+        <li>Deschide aplicația <strong>Certa</strong> și intră în cont.</li>
+        <li>Apasă iconița <strong>⚙</strong> din ecranul principal, ca să ajungi la <strong>Setări</strong>.</li>
+        <li>Derulează la secțiunea <strong>Cont</strong> și apasă <strong>Șterge contul definitiv</strong>.</li>
+        <li>Confirmă în fereastra care apare. Contul se șterge imediat și ești deconectat.</li>
+      </ol>
+    </div>
 
-<div class="card">
-<h2 style="margin-top:0">Din aplicație (cel mai rapid)</h2>
-<ol class="steps">
-<li>Deschide aplicația Certa și intră în cont.</li>
-<li>Apasă iconița <b>⚙</b> din ecranul principal, ca să ajungi la <b>Setări</b>.</li>
-<li>Derulează la secțiunea <b>Cont</b> și apasă <b>Șterge contul definitiv</b>.</li>
-<li>Confirmă în fereastra care apare.</li>
-</ol>
-<p>Contul se șterge imediat și ești deconectat.</p>
-</div>
+    <h2>2. Dacă nu mai ai acces la aplicație</h2>
+    <p>Trimite un email la <a href="mailto:suport.certa@gmail.com">suport.certa@gmail.com</a>, cu subiectul <em>„Solicitare ștergere cont Certa”</em>, și scrie în mesaj <strong>numărul de telefon</strong> cu care ți-ai creat contul. Ne ocupăm de cerere în cel mult <strong>30 de zile</strong>.</p>
 
-<div class="card">
-<h2 style="margin-top:0">Dacă nu mai ai acces la aplicație</h2>
-<p>Trimite un email la <a href="mailto:suport.certa@gmail.com?subject=Solicitare%20%C8%99tergere%20cont%20Certa">suport.certa@gmail.com</a>, cu subiectul „Solicitare ștergere cont Certa”, și scrie în mesaj <b>numărul de telefon</b> cu care ți-ai creat contul. Ne ocupăm de cerere în cel mult 30 de zile.</p>
-</div>
+    <h2>Ce se șterge imediat</h2>
+    <ul>
+      <li>Profilul (nume, vârstă, descriere, interese, preferințe);</li>
+      <li>Toate pozele de profil;</li>
+      <li>Reprezentarea matematică a feței (date biometrice din AWS);</li>
+      <li>Mesajele și pozele trimise în conversații;</li>
+      <li>Like-urile, potrivirile și blocările asociate contului;</li>
+      <li>Numărul de telefon asociat contului (cu excepția conturilor suspendate pentru abuz, detaliată mai jos).</li>
+    </ul>
 
-<h2>Ce se șterge</h2>
-<ul>
-<li>profilul (nume, vârstă, descriere, interese);</li>
-<li>pozele de profil;</li>
-<li>reprezentarea matematică a feței (date biometrice);</li>
-<li>mesajele și pozele trimise în conversații;</li>
-<li>like-urile, potrivirile și blocările asociate contului (raportările se păstrează 1 an, pentru siguranță);</li>
-<li>numărul de telefon asociat contului.</li>
-</ul>
-
-<h2>Ce se poate păstra</h2>
-<p>Putem păstra, doar cât cere legea, datele necesare pentru obligații legale (de exemplu evidențe contabile pentru eventuale achiziții făcute în aplicație). Mai multe detalii găsești în <a href="privacy.html">Politica de confidențialitate</a>.</p>
-
-
-</main>
+    <h2>Ce se păstrează temporar (conform legii)</h2>
+    <ul>
+      <li><strong>Evidențe contabile:</strong> Datele tranzacțiilor efectuate prin Google Play se păstrează <strong>5 ani</strong>, conform Legii contabilității.</li>
+      <li><strong>Raportări de abuz:</strong> Copiile raportărilor trimise sau primite (inclusiv cele max. 30 de mesaje aferente) se păstrează <strong>1 an</strong>, pentru siguranța utilizatorilor și soluționarea eventualelor litigii.</li>
+      <li><strong>Conturi suspendate:</strong> Pentru conturile închise din cauza încălcării grave a Termenilor, păstrăm timp de <strong>1 an</strong> o amprentă criptografică (hash ireversibil) a numărului de telefon, pentru a preveni reînscrierea abuzivă.</li>
+    </ul>
+  </main>
 <footer>SC STEMAR PROD SRL · CUI 47905537 · <a href="mailto:suport.certa@gmail.com">suport.certa@gmail.com</a></footer>
 </body>
 </html>
